@@ -1,7 +1,8 @@
 ---
-title: My GitHub Pages Notebook!
+title: Leonardo's Notes
 ---
 
-Hello world!
+Salve.
 
-Write some words here!
+This is a website where I will post some of my notes.
+
