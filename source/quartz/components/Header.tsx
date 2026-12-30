@@ -47,6 +47,22 @@ Header.css = `
   padding: 12px 0;
 }
 
+@media (min-width: 801px) {
+  .page > #quartz-body .sidebar.left {
+    padding-top: 8rem !important;
+  }
+
+  .page > #quartz-body .page-header {
+    margin-top: 8rem !important;
+  }
+}
+
+@media (min-width: 1201px) {
+  .page > #quartz-body .sidebar.right {
+    padding-top: 8rem !important;
+  }
+}
+
 #header .header-container {
   max-width: 1320px;
   margin: 0 auto;
