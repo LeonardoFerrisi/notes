@@ -16,14 +16,16 @@ const Header: QuartzComponent = ({ fileData, children }: QuartzComponentProps) =
   return (
     <header id="header">
       <div class="header-container">
-        <a href="https://leonardoferrisi.com/" class="logo">
+        <a href="https://leonardoferrisi.com/" class="logo" data-router-ignore>
           <img src={joinSegments(baseDir, "static/logo.webp")} alt="Leonardo Ferrisi" />
         </a>
         <nav class="navbar">
           <ul>
             {links.map(({ href, label }) => (
               <li>
-                <a href={href}>{label}</a>
+                <a href={href} data-router-ignore>
+                  {label}
+                </a>
               </li>
             ))}
           </ul>
